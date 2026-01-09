@@ -1,0 +1,9 @@
+
+{
+  "name": "Infinite Connection",
+  "description": "A high-performance real-time chat application featuring AI-powered interactions, secure authentication simulation, and a sleek responsive interface built with React and Tailwind CSS.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
